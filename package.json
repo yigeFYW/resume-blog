@@ -29,6 +29,6 @@
   },
   "devDependencies": {
     "dotenv": "^17.4.2",
-    "qiniu": "^7.15.2"
+    "qiniu": "^8.0.1"
   }
 }
